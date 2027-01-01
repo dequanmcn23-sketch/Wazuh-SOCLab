@@ -1,4 +1,4 @@
-# Wazuh-SOCLab
+
 # SOC Home Lab — Wazuh, Sysmon, and Kali Linux
 
 ## Overview
